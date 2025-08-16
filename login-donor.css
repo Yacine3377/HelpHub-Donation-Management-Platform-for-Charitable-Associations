@@ -1,0 +1,215 @@
+/* login-donor.css - Premium Donor Login Styling */
+
+@import url('https://fonts.googleapis.com/css?family=Poppins');
+
+/* BASIC */
+html {
+  background-color: #56baed;
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* NAVBAR STYLES */
+.navbar {
+  background-color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 10px 0 rgba(0,0,0,0.1);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.navbar .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #56baed !important;
+  text-decoration: none;
+}
+
+.navbar-nav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-nav li {
+  margin-left: 20px;
+}
+
+.navbar-nav a {
+  color: #333;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navbar-nav a:hover {
+  color: #56baed;
+}
+
+/* LOGIN FORM STYLES */
+.mt-5 {
+  margin-top: 3rem;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 0 -15px;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.col-md-6 {
+  width: 100%;
+  max-width: 500px;
+  padding: 0 15px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 30px 60px 0 rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 30px;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #0d0d0d;
+  margin-bottom: 30px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+.mb-3 {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  color: #555;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-control {
+  background-color: #f6f6f6;
+  border: none;
+  color: #0d0d0d;
+  padding: 15px 20px;
+  font-size: 16px;
+  width: 100%;
+  border: 2px solid #f6f6f6;
+  border-radius: 5px;
+  transition: all 0.5s ease-in-out;
+  box-sizing: border-box;
+}
+
+.form-control:focus {
+  background-color: #fff;
+  border-bottom: 2px solid #5fbae9;
+  outline: none;
+}
+
+.btn {
+  background-color: #56baed;
+  border: none;
+  color: white;
+  padding: 15px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  text-transform: uppercase;
+  font-size: 13px;
+  box-shadow: 0 10px 30px 0 rgba(95,186,233,0.4);
+  border-radius: 5px;
+  transition: all 0.3s ease-in-out;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background-color: #39ace7;
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.w-100 {
+  width: 100%;
+}
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+  animation: fadeIn 0.6s ease-out both;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar .container {
+    flex-direction: column;
+  }
+  
+  .navbar-nav {
+    margin-top: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .navbar-nav li {
+    margin: 5px 10px;
+  }
+  
+  .card-body {
+    padding: 20px;
+  }
+  
+  .col-md-6 {
+    padding: 0;
+  }
+}

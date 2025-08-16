@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription Association - HelpHub</title>
+    <link rel="stylesheet" href="DonSignup.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <a class="navbar-brand" href="#">HelpHub</a>
+            <ul class="navbar-nav">
+                <li><a href="page1.html">Accueil</a></li>
+                <li><a href="projets.html">Projets</a></li>
+                <li><a href="login.html">Connexion</a></li>
+                <li><a href="register.html">Inscription</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="header">
+        <h1>Inscription des Donateurs</h1>
+        <p>Rejoignez HelpHub pour collecter des dons et financer vos projets.</p>
+    </header>
+
+    <section class="form-container">
+        <h2>Créer un compte Donateur</h2>
+        <form id="DonForm" action="DonSignup.html" method="POST" enctype="multipart/form-data">
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" required pattern="[A-Za-zÀ-ÿ\s]{2,}">
+
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom" required pattern="[A-Za-zÀ-ÿ\s]{2,}">
+
+            <label for="cin">Numéro CIN :</label>
+            <input type="text" id="cin" name="cin" required pattern="\d{8}">
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="pseudo">Pseudo :</label>
+            <input type="text" id="pseudo" name="pseudo" required pattern="[A-Za-z]{4,}">
+
+            <label for="password">Mot de Passe :</label>
+            <input type="password" id="password" name="password" required pattern=".{8,}[#$]">
+
+            <button type="submit" class="btn">S'inscrire</button>
+        </form>
+    </section>
+    <script src="don.js"></script>
+    <footer class="footer">
+        <p>&copy; 2025 HelpHub. Tous droits réservés.</p>
+    </footer>
+</body>
+</html>

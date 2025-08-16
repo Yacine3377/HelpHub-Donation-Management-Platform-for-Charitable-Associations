@@ -1,0 +1,233 @@
+/* page1.css - Premium Homepage Styling */
+
+@import url('https://fonts.googleapis.com/css?family=Poppins');
+
+/* BASIC */
+html {
+  background-color: #56baed;
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  color: #92badd;
+  text-decoration: none;
+  font-weight: 400;
+}
+
+/* NAVBAR STYLES */
+.navbar {
+  background-color: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 10px 0 rgba(0,0,0,0.1);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #56baed !important;
+}
+
+.navbar-nav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-nav li {
+  margin-left: 20px;
+}
+
+.navbar-nav a {
+  color: #333;
+  font-weight: 500;
+}
+
+.navbar-nav a:hover {
+  color: #56baed;
+}
+
+/* HEADER STYLES */
+header {
+  background-color: #56baed;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* MAIN CONTENT STYLES */
+.cont1 {
+  flex: 1;
+  padding: 40px 0;
+}
+
+section {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.col-md-6 {
+  flex: 1;
+  min-width: 300px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px 0 rgba(0,0,0,0.1);
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+p {
+  color: #555;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* BUTTON STYLES */
+.btn {
+  display: inline-block;
+  padding: 12px 30px;
+  border-radius: 5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: all 0.3s ease-in-out;
+  margin-right: 10px;
+  margin-bottom: 10px;
+}
+
+.btn-success {
+  background-color: #56baed;
+  color: white;
+  box-shadow: 0 10px 30px 0 rgba(95,186,233,0.4);
+}
+
+.btn-success1 {
+  background-color: #39ace7;
+  color: white;
+  box-shadow: 0 10px 30px 0 rgba(95,186,233,0.4);
+}
+
+.btn-warning {
+  background-color: #56baed;
+  color: white;
+  box-shadow: 0 10px 30px 0 rgba(95,186,233,0.4);
+}
+
+.btn-primary {
+  background-color: #39ace7;
+  color: white;
+  box-shadow: 0 10px 30px 0 rgba(95,186,233,0.4);
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 30px 0 rgba(95,186,233,0.6);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+.d-flex {
+  display: flex;
+}
+
+.gap-2 {
+  gap: 15px;
+}
+
+/* FOOTER STYLES */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+}
+
+/* ANIMATIONS */
+.fadeIn {
+  animation: fadeIn 1s both;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fadeIn.first {
+  animation-delay: 0.4s;
+}
+
+.fadeIn.second {
+  animation-delay: 0.6s;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .navbar-nav {
+    flex-direction: column;
+    margin-top: 15px;
+  }
+  
+  .navbar-nav li {
+    margin: 5px 0;
+  }
+  
+  .d-flex {
+    flex-direction: column;
+  }
+  
+  .gap-2 {
+    gap: 10px;
+  }
+  
+  .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
+
+
